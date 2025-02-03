@@ -32,12 +32,15 @@ yum install wget
 
 The `zcat` and `dd` commands are Linux commands. `zcat` is available for Windows using [Git Bash](https://git-scm.com/downloads), [mingw-w64](https://www.mingw-w64.org/downloads/), or [Cygwin](https://www.cygwin.com/install.html) which comes with a terminal interface and C-libraries for Windows. But you can also extract the images using third party compression applications like [7zip](https://www.7-zip.org/download.html) or [WinRAR](https://www.win-rar.com/download.html).
 
-To merge the two extracted images into one, use the Windows Terminal command:
+Using PowerShell:
 
-```bat
+```PowerShell
+Invoke-WebRequest -Uri "https://dl.sd-card-images.johang.se/boots/2025-02-01/boot-raspberrypi_4b.bin.gz"
+Invoke-WebRequest -Uri "https://dl.sd-card-images.johang.se/debians/2025-02-03/debian-bullseye-arm64-XXXXXX.bin.gz"
 "C:\Program Files\7-Zip\7z.exe" e boot-raspberrypi_4b.bin.gz
-"C:\Program Files\7-Zip\7z.exe" e debian-buster-arm64-XXXXXX.img.bin.gz
-copy /b tmp.img + ext4.img sd-card.img
+"C:\Program Files\7-Zip\7z.exe" e debian-bullseye-arm64-XXXXXX.img.bin.gz
+Get-Content "tmp.img" | Set-Content "sd-card.img"
+Get-Content "ext4.img" | Add-Content "sd-card.img"
 ```
 
 Then use an image flasher software like [balenaEtcher](https://etcher.balena.io/) to flash the image onto a memory card.
