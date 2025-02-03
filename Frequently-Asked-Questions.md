@@ -15,3 +15,7 @@ The root user password is defined lastly in the filename of the downloaded image
 ## Why isn't WiFi or Bluetooth working?
 
 The WiFi and Bluetooth libraries are not embedded with the releases for minimalistic reasons.
+
+## How do I connect to the internet without any WiFi networking?
+
+Your cable ethernet adapter should be fully functioning. Plug a cable in and the board should automatically tak you online. From there you can work your way into installing additional drivers and software.
