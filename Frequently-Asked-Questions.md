@@ -10,9 +10,11 @@ Visit the external website at [https://sd-card-images.johang.se/](https://sd-car
 
 ## How do I get around an error saying the `wget` command isn't found on my computer?
 
-Try using curl, which is more commonly preinstalled on machines
+Try using curl, which is more commonly preinstalled on machines:
 
+```bash
 curl -O https://dl.sd-card-images.johang.se/debians/YYYY-MM-DD/debian-buster-arm64-XXXXXX.img.bin.gz
+```
 
 ## How do I use `zcat` and `dd` commands for making a Linux image on a Windows computer?
 
@@ -21,6 +23,8 @@ The `zcat` and `dd` commands are Linux commands. `zcat` is available for Windows
 To merge the two extracted images into one, use the Windows Terminal command:
 
 ```bat
+"C:\Program Files\7-Zip\7z.exe" e boot-raspberrypi_4b.bin.gz
+"C:\Program Files\7-Zip\7z.exe" e debian-buster-arm64-XXXXXX.img.bin.gz
 copy /b tmp.img + ext4.img sd-card.img
 ```
 
