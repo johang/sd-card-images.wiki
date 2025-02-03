@@ -18,4 +18,4 @@ The WiFi and Bluetooth libraries are not embedded with the releases for minimali
 
 ## How do I connect to the internet without any WiFi networking?
 
-Your cable ethernet adapter should be fully functioning. Plug a cable in and the board should automatically tak you online. From there you can work your way into installing additional drivers and software.
+Your onboard Ethernet cable adapter should be fully functioning. Plug a cable into it and the board should automatically take you online. From there you can work your way into installing additional drivers and software.
