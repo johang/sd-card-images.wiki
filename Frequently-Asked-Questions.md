@@ -1,5 +1,13 @@
 # Frequently Asked Questions
 
+## What boards are supported?
+
+The list of the current supported boards are located on an external page at [https://sd-card-images.johang.se/](https://sd-card-images.johang.se/).
+
+## Where can I download images for my specific board?
+
+Visit the external website at [https://sd-card-images.johang.se/](https://sd-card-images.johang.se/). Selecting your board on the page will take you to a page with a variety of downloads and instructions.
+
 ## What is the password for the root user?
 
 The root user password is defined lastly in the filename of the downloaded image. I.e. for `debian-trixie-arm64-biexe4.bin.gz` the root user password is "biexe4".
