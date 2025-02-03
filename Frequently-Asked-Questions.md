@@ -10,10 +10,22 @@ Visit the external website at [https://sd-card-images.johang.se/](https://sd-car
 
 ## How do I get around an error saying the `wget` command isn't found on my computer?
 
-Try using curl, which is more commonly preinstalled on machines:
+Just grab the file using any download tool you prefer. Try using curl, which is more commonly preinstalled on machines:
 
 ```bash
 curl -O https://dl.sd-card-images.johang.se/debians/YYYY-MM-DD/debian-buster-arm64-XXXXXX.img.bin.gz
+```
+
+Otherwise install wget using your package manager.
+
+Debian based Linux systems:
+```bash
+apt install wget
+```
+
+RHEL based Linux systems:
+```bash
+yum install wget
 ```
 
 ## How do I use `zcat` and `dd` commands for making a Linux image on a Windows computer?
