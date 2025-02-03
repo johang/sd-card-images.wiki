@@ -8,14 +8,20 @@ The list of the current supported boards are located on an external page at [htt
 
 Visit the external website at [https://sd-card-images.johang.se/](https://sd-card-images.johang.se/). Selecting your board on the page will take you to a page with a variety of downloads and instructions.
 
+## How do I get around an error saying the `wget` command isn't found on my computer?
+
+Try using curl, which is more commonly preinstalled on machines
+
+curl -O https://dl.sd-card-images.johang.se/debians/YYYY-MM-DD/debian-buster-arm64-XXXXXX.img.bin.gz
+
 ## How do I use `zcat` and `dd` commands for making a Linux image on a Windows computer?
 
-The `zcat` and `dd` commands are Linux commands. `zcat` is available for Windows using [Git Bash](https://git-scm.com/downloads), [mingw-w64](https://www.mingw-w64.org/downloads/), or [Cygwin](https://www.cygwin.com/install.html) which comes with a terminal interface and C-libraries for Windows. But the .gz archive can also be extracted using Windows File Explorer by right clicking the file and choosing Extract, or with the use of third party applications like [7zip](https://www.7-zip.org/download.html) or [WinRAR](https://www.win-rar.com/download.html).
+The `zcat` and `dd` commands are Linux commands. `zcat` is available for Windows using [Git Bash](https://git-scm.com/downloads), [mingw-w64](https://www.mingw-w64.org/downloads/), or [Cygwin](https://www.cygwin.com/install.html) which comes with a terminal interface and C-libraries for Windows. But you can also extract the images using third party compression applications like [7zip](https://www.7-zip.org/download.html) or [WinRAR](https://www.win-rar.com/download.html).
 
-To merge the two extracted files into one image, use the command:
+To merge the two extracted images into one, use the Windows Terminal command:
 
 ```bat
-copy /b boot-raspberrypi_3b.img + debian-buster-arm64-XXXXXX.img sd-card.img
+copy /b tmp.img + ext4.img sd-card.img
 ```
 
 Then use an image flasher software like [balenaEtcher](https://etcher.balena.io/) to flash the image onto a memory card.
