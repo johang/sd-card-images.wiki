@@ -10,7 +10,9 @@ Visit the external website at [https://sd-card-images.johang.se/](https://sd-car
 
 ## How do I use `zcat` and `dd` commands for making a Linux image on a Windows computer?
 
-The `zcat` and `dd` commands are Linux commands. You need to extract the .xy archive by right clicking it in file explorer then choosing Extract. You can also use 7zip or WinRAR for this process.
+The `zcat` and `dd` commands are Linux commands. `zcat` is available for Windows using Git Bash, mingw-w64, or Cygwin which comes with a terminal interface and C-libraries. But the .gz archive can also be extracted by right clicking it in Windows File Explorer and choosing Extract, or with the use of third party applications like 7zip or WinRAR.
+
+To merge the two extracted files into one image, use the command:
 
 ```bat
 copy /b boot-raspberrypi_3b.img + debian-buster-arm64-XXXXXX.img sd-card.img
