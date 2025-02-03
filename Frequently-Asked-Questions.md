@@ -10,12 +10,13 @@ Visit the external website at [https://sd-card-images.johang.se/](https://sd-car
 
 ## How do I use `zcat` and `dd` commands for making a Linux image on a Windows computer?
 
-The `zcat` and `dd` commands are Linux commands. Install [Git Bash](https://git-scm.com/downloads), [MINGW64](https://www.mingw-w64.org/), or [Cygwin](https://www.cygwin.com/) which comes with a Bash/Terminal interface and some common C-libraries for Windows. From there you will be able to run the `zcat` and `dd` commands.
+The `zcat` and `dd` commands are Linux commands. You need to extract the .xy archive by right clicking it in file explorer then choosing Extract. You can also use 7zip or WinRAR for this process.
 
+```bat
+copy /b boot-raspberrypi_3b.img + debian-buster-arm64-XXXXXX.img sd-card.img
 ```
-zcat boot-raspberrypi_3b.bin.gz debian-buster-arm64-XXXXXX.bin.gz > sd-card.img
-dd if=sd-card.img of=/dev/sdXXX
-```
+
+Then use an image flasher software like [balenaEtcher](https://etcher.balena.io/) to flash the image onto a memory card or USB.
 
 ## What is the password for the root user?
 
