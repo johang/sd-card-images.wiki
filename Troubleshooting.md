@@ -4,4 +4,4 @@ A good starting point is to gather some data of what is happening. For this you 
 
 By collecting data and logs you can start a topic under [Discussions](https://github.com/johang/sd-card-images/discussions) to engage in discussion with other users how to resolve your specific problem.
 
-Note: The correct baud speed and COM settings are required or your monitor will just show you gibberish. Be aware of cheap PL2303x UART cables. They might not support your board's baud speed, or not transfer the intact data. A higher quality UART chip FT232/FT232R/FT232RL/FT232BL might save you a lot of trouble.
+Note: The correct baud speed and COM settings are required or your monitor will just show you gibberish. Be aware of cheap PL2303x UART cables. They might not support your board's baud speed, or not transfer the intact data. A higher quality UART chip like FT232/FT232R/FT232RL/FT232BL might save you a lot of trouble.
