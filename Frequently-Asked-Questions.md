@@ -10,7 +10,7 @@ Visit the external website at [https://sd-card-images.johang.se/](https://sd-car
 
 ## How do I use `zcat` and `dd` commands for making a Linux image on a Windows computer?
 
-The `zcat` and `dd` commands are Linux commands. `zcat` is available for Windows using Git Bash, [mingw-w64](https://www.mingw-w64.org/downloads/), or [Cygwin](https://www.cygwin.com/install.html) which comes with a terminal interface and C-libraries for Windows. But the .gz archive can also be extracted using Windows File Explorer by right clicking the file and choosing Extract, or with the use of third party applications like [7zip](https://www.7-zip.org/download.html) or [WinRAR](https://www.win-rar.com/download.html).
+The `zcat` and `dd` commands are Linux commands. `zcat` is available for Windows using [Git Bash](https://git-scm.com/downloads), [mingw-w64](https://www.mingw-w64.org/downloads/), or [Cygwin](https://www.cygwin.com/install.html) which comes with a terminal interface and C-libraries for Windows. But the .gz archive can also be extracted using Windows File Explorer by right clicking the file and choosing Extract, or with the use of third party applications like [7zip](https://www.7-zip.org/download.html) or [WinRAR](https://www.win-rar.com/download.html).
 
 To merge the two extracted files into one image, use the command:
 
@@ -18,7 +18,7 @@ To merge the two extracted files into one image, use the command:
 copy /b boot-raspberrypi_3b.img + debian-buster-arm64-XXXXXX.img sd-card.img
 ```
 
-Then use an image flasher software like [balenaEtcher](https://etcher.balena.io/) to flash the image onto a memory card or USB.
+Then use an image flasher software like [balenaEtcher](https://etcher.balena.io/) to flash the image onto a memory card.
 
 ## What is the password for the root user?
 
