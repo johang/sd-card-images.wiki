@@ -1,5 +1,3 @@
-# Frequently Asked Questions
-
 ## What boards are supported?
 
 The list of the current supported boards are located on an external page at [https://sd-card-images.johang.se/](https://sd-card-images.johang.se/).
