@@ -62,3 +62,11 @@ sudo dmesg | grep firmware
 ## How do I connect to the internet without any WiFi networking?
 
 Your onboard Ethernet cable adapter should be fully functioning. Plug a cable into it and the board should automatically take you online. From there you can work your way into installing additional drivers and software.
+
+## How do I backup my system to a new image file?
+
+The `dd` command also work for creating images. Assuming the storage drive is `/dev/mmcblk1`, then type the following command:
+
+```bash
+sudo dd if=/dev/mmcblk1 bs=4M status=progress | gzip > /path/to/backup.img.gz
+```
