@@ -53,6 +53,12 @@ The root user password is defined lastly in the filename of the downloaded image
 
 The WiFi and Bluetooth libraries are not embedded with the releases for minimalistic reasons.
 
+Find out which expected firmware files that failed to load with this command:
+
+```bash
+sudo dmesg | grep firmware
+```
+
 ## How do I connect to the internet without any WiFi networking?
 
 Your onboard Ethernet cable adapter should be fully functioning. Plug a cable into it and the board should automatically take you online. From there you can work your way into installing additional drivers and software.
