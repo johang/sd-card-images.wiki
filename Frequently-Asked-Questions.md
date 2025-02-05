@@ -41,8 +41,8 @@ Invoke-WebRequest -Uri "https://dl.sd-card-images.johang.se/debians/2025-02-03/d
 sudo winget install "7-Zip"
 
 # Extract Files Using 7-Zip
-"%ProgramFiles%\7-Zip\7z.exe" e boot-raspberrypi_4b.bin.gz
-"%ProgramFiles%\7-Zip\7z.exe" e debian-bullseye-arm64-XXXXXX.img.bin.gz
+"%ProgramFiles%\7-Zip\7z.exe" e "boot-raspberrypi_4b.bin.gz"
+"%ProgramFiles%\7-Zip\7z.exe" e "debian-bullseye-arm64-XXXXXX.img.bin.gz"
 
 # Merge Extracted Files Into New SD Card Image
 Get-Content "tmp.img" | Set-Content "sd-card.img"
