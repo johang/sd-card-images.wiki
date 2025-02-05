@@ -25,10 +25,15 @@ RHEL based Linux systems:
 ```bash
 yum install wget
 ```
-
 ## How do I use `zcat` and `dd` commands for making a Linux image on a Windows computer?
 
 The `zcat` and `dd` commands are Linux commands. `zcat` is available for Windows using [Git Bash](https://git-scm.com/downloads), [mingw-w64](https://www.mingw-w64.org/downloads/), [Cygwin](https://www.cygwin.com/install.html), or [MSYS2](https://www.msys2.org/) which comes with a command line interface and C-libraries for Windows. But you can also extract the images using third party compression applications like [7zip](https://www.7-zip.org/download.html) or [WinRAR](https://www.win-rar.com/download.html).
+
+Merge the extracted files into a card image like this:
+
+```bat
+copy /b tmp.img + ext4.img sd-card.img
+```
 
 Then use an image flasher software like [balenaEtcher](https://etcher.balena.io/) to flash the image onto a memory card.
 
