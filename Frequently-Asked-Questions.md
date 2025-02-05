@@ -35,7 +35,7 @@ Merge the extracted files into a card image like this:
 copy /b tmp.img + ext4.img sd-card.img
 ```
 
-Then use an image flasher software like [balenaEtcher](https://etcher.balena.io/) to flash the image onto a memory card.
+Then use an image flasher software like [balenaEtcher](https://etcher.balena.io/), [Rufus](https://rufus.ie/), or [ImageUSB](https://www.osforensics.com/tools/write-usb-images.html) to flash the image onto a memory card.
 
 ## What is the password for the root user?
 
