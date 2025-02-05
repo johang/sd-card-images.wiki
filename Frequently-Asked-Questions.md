@@ -32,11 +32,6 @@ The `zcat` and `dd` commands are Linux commands. `zcat` is available for Windows
 
 Then use an image flasher software like [balenaEtcher](https://etcher.balena.io/) to flash the image onto a memory card.
 
-```PowerShell
-# Install balenaEtcher (if not already)
-sudo winget install balenaEtcher
-```
-
 ## What is the password for the root user?
 
 The root user password is defined lastly in the filename of the downloaded image. I.e. for `debian-trixie-arm64-biexe4.bin.gz` the root user password is "biexe4".
