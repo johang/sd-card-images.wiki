@@ -28,20 +28,33 @@ yum install wget
 
 ## How do I use `zcat` and `dd` commands for making a Linux image on a Windows computer?
 
-The `zcat` and `dd` commands are Linux commands. `zcat` is available for Windows using [Git Bash](https://git-scm.com/downloads), [mingw-w64](https://www.mingw-w64.org/downloads/), or [Cygwin](https://www.cygwin.com/install.html) which comes with a terminal interface and C-libraries for Windows. But you can also extract the images using third party compression applications like [7zip](https://www.7-zip.org/download.html) or [WinRAR](https://www.win-rar.com/download.html).
+The `zcat` and `dd` commands are Linux commands. `zcat` is available for Windows using [Git Bash](https://git-scm.com/downloads), [mingw-w64](https://www.mingw-w64.org/downloads/), [Cygwin](https://www.cygwin.com/install.html), or [MSYS2](https://www.msys2.org/) which comes with a command line interface and C-libraries for Windows. But you can also extract the images using third party compression applications like [7zip](https://www.7-zip.org/download.html) or [WinRAR](https://www.win-rar.com/download.html).
 
 Using PowerShell:
 
 ```PowerShell
-Invoke-WebRequest -Uri "https://dl.sd-card-images.johang.se/boots/2025-02-01/boot-raspberrypi_4b.bin.gz"
-Invoke-WebRequest -Uri "https://dl.sd-card-images.johang.se/debians/2025-02-03/debian-bullseye-arm64-XXXXXX.bin.gz"
-"C:\Program Files\7-Zip\7z.exe" e boot-raspberrypi_4b.bin.gz
-"C:\Program Files\7-Zip\7z.exe" e debian-bullseye-arm64-XXXXXX.img.bin.gz
+# Download SD Card Images
+Invoke-WebRequest -Uri "https://dl.sd-card-images.johang.se/boots/2025-02-01/boot-raspberrypi_4b.bin.gz" -OutFile "boot-raspberrypi_4b.bin.gz"
+Invoke-WebRequest -Uri "https://dl.sd-card-images.johang.se/debians/2025-02-03/debian-bullseye-arm64-XXXXXX.bin.gz" -OutFile "debian-bullseye-arm64-XXXXXX.bin.gz"
+
+# Install 7-Zip (if not already)
+sudo winget install "7-Zip"
+
+# Extract Files Using 7-Zip
+"%ProgramFiles%\7-Zip\7z.exe" e boot-raspberrypi_4b.bin.gz
+"%ProgramFiles%\7-Zip\7z.exe" e debian-bullseye-arm64-XXXXXX.img.bin.gz
+
+# Merge Extracted Files Into New SD Card Image
 Get-Content "tmp.img" | Set-Content "sd-card.img"
 Get-Content "ext4.img" | Add-Content "sd-card.img"
 ```
 
 Then use an image flasher software like [balenaEtcher](https://etcher.balena.io/) to flash the image onto a memory card.
+
+```PowerShell
+# Install balenaEtcher (if not already)
+sudo winget install balenaEtcher
+```
 
 ## What is the password for the root user?
 
