@@ -16,6 +16,8 @@ You should change root password.
 
 If your SD card is larger than 4 GB, you can extend the root filesystem after writing it to the SD card.
 
+    # apt install parted
+    ...
     # parted -a opt /dev/sdXXX "resizepart 2 100%"
     ...
     # partprobe
